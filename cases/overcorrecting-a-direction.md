@@ -7,7 +7,8 @@ briefed the designer that way. When that was turned down ("it needs depth: thick
 coloured accents"), the Keeper swung the other way and briefed thick, thin and colour for the
 graphic and every frame, again without asking. Earlier forms of the same miss: a passing remark
 ("the top element can be more subtle") written into the rulebook as a rule; "not more added
-elements" read as "add nothing"; "a real outlier" read as "the barest version".
+elements" read as "add nothing"; "a real outlier" read as "the barest version"; a guess ("a boxed deck") pre-filled into the
+rulebook, which got the owner stuck in that box.
 **What the owner expected.** "I say a direction and you don't ask what I want, you go out on a
 limb and overcorrect. And it's not the first."
 **Cause.** The Keeper read the references and the owner's words on its own and passed its
@@ -17,4 +18,4 @@ said that a direction in words (more depth, thinner, bolder) also needs asking h
 **What was changed.** `design.md`, "Ask before the first picture": a direction in words gets the
 same treatment as a reference. Ask what it looks like to the owner and how far it goes, and say
 the reading back before it goes into a brief. A correction moves a design part of the way, never
-to the opposite end. Close to `latching-on-the-last-message.md`, which is about the same swing.
+to the opposite end: after a no, ask what the no protects before the next brief. Close to `latching-on-the-last-message.md`, which is about the same swing.
