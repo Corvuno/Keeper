@@ -9,6 +9,10 @@ graphic and every frame, again without asking. Earlier forms of the same miss: a
 ("the top element can be more subtle") written into the rulebook as a rule; "not more added
 elements" read as "add nothing"; "a real outlier" read as "the barest version"; a guess ("a boxed deck") pre-filled into the
 rulebook, which got the owner stuck in that box.
+The next round then went the other way: after the divider was put on hold, the Keeper briefed one
+frame build to be drawn, so the round came back as one picture per screen. The owner: "It's one
+lonely option." The round rule (three or four options plus an outlier, `owner.md`) was already
+there; the Keeper treated a direction agreed in words as the design itself.
 **What the owner expected.** "I say a direction and you don't ask what I want, you go out on a
 limb and overcorrect. And it's not the first."
 **Cause.** The Keeper read the references and the owner's words on its own and passed its

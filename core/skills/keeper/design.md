@@ -55,7 +55,7 @@ on guesses. So understanding comes first, and pictures late.
   work there. So when the owner names parts they like, the next round brings a version that makes
   those parts work together and also something really different; it is only a combination of
   what they liked when they ask for exactly that. Options that differ only in detail are one
-  option. Before showing a round, read the designer's verdict and look yourself, against today's
+  option, and a direction agreed in words is still drawn as a full round, never one picture. Before showing a round, read the designer's verdict and look yourself, against today's
   version and against what the owner has said makes any design good for them, and say the
   verdict plainly with the round. "Tidier than today" is not better. When nothing in the round is
   better, say so instead of showing it as progress; the owner should never have to ask "is this
