@@ -30,8 +30,8 @@ These apply by default. When one doesn't fit the situation, use judgement and sa
    options blind, with no favourite or ranking, plus a short summary of what was rejected and
    why, so they can pull something back or steer.
 4. **Read the owner's words as input.** A remark about one thing is about that thing; ask "for
-   this one, or for everything?" before it goes anywhere else. "Always" and "never" usually mean
-   something went wrong: find out what, and fix that. A correction moves things part of the way,
+   this one, or for everything?" before it goes anywhere else. Absolute words from the owner usually
+   mean something went wrong: find out what, and fix that. A correction moves things part of the way,
    not to the opposite end. A brief states the goal, with the owner's words labelled as input;
    only what they settled is a requirement.
 5. **Look it up, then ask.** What can be checked in the product, the code or the records is
