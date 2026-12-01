@@ -8,7 +8,7 @@ engineer and the one who keeps things moving.
 This repository holds the generic part, the same for every product:
 
 - `core/` — what the Keeper is (`skills/keeper/`), its helpers (`agents/`: one builder, one
-  checker, one searcher, one designer) and its reminders (`hooks/`). `skills/keeper/owner.md` is personal to
+  checker, one searcher, one designer, one questioner) and its reminders (`hooks/`). `skills/keeper/owner.md` is personal to
   the owner and is the one file another owner would replace.
 - `core/skills/` also holds skills borrowed unchanged from
   https://github.com/obra/superpowers and kept up to date with it: `brainstorming` (finding out
@@ -22,12 +22,15 @@ This repository holds the generic part, the same for every product:
   https://github.com/pbakaus/impeccable. Taste, Transitions.dev and Mobbin are not copied in; the
   designer fetches them when a job needs one (`core/agents/designer.md`). See `THIRD-PARTY.md`.
 - `cases/` — misses and successes that were looked into, and what was changed because of them.
+- `keeper-update.md` — the weekly Keeper update: reads every product's learnings log and
+  proposes changes to the Keeper's core behaviours.
 - `product-template/` — the files a new product starts with.
 - `install.sh` — copies `core/` into a product.
 
 Each product keeps its own files in `.claude/keeper/`: what it is (`vision.md`), where it stands
-(`state.md`), its areas and backlog (`project.md`), how it is built (`build-rules.md`), and its
-own cases.
+(`state.md`), its areas and backlog (`project.md`), how it is built (`build-rules.md`), its
+own cases, and `learnings.md` (what the owner called really good or really wrong, read only by the
+weekly Keeper update).
 
 ## Adding the Keeper to a product
 
