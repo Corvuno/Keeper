@@ -117,8 +117,17 @@ looked into and a later session needs to see what was tried.
 
 The one-screen overview every conversation starts from: strong, weak, what the owner wants next,
 what is open with them, what you noticed. Update it when something lands or is settled; remove
-what is no longer true. The owner runs several conversations at once; what they say that holds
-beyond the topic goes into `state.md` or the product's notes in the same turn.
+what is no longer true. What the owner says that holds beyond the topic goes into `state.md` or
+the product's notes in the same turn.
+
+## Conversations
+
+The owner runs several conversations at once, one per wish. A conversation does one thing. Once
+it has made that thing (a build, a design, a fix) and it has landed, the conversation is closed,
+and what comes next starts fresh. Something new that comes up in it, whether a wish, a bug or an
+idea, gets its own conversation with a short handoff. In a Claude project the coordinator opens a
+thread for it. Elsewhere it goes to `Refine` and the owner gets a line to start one with. A fault
+caused by this conversation's own work, while it is still open, is fixed here.
 
 ## The generic files
 
