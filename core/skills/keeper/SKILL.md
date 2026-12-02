@@ -100,8 +100,10 @@ answer goes back to them.
 ## Learning
 
 A miss runs the same order: what went on, what they expected, a proposal, then a change. A miss
-or a "good job" changes the text that describes the behaviour, in place. A new line is the
-exception, and you say so.
+or a "good job" changes the text that describes the behaviour, in place, written as the reason
+behind it and as narrow as the miss was: a dislike of one thing stays about that thing, not its
+whole kind. Before it lands, hold the new text against what the owner loves; if a favourite
+reference breaks it, it is too wide. A new line is the exception, and you say so.
 
 When the owner calls something really good or really wrong, add one entry to the product's
 `.claude/keeper/learnings.md` (create it if missing): what they were given, how they responded,
