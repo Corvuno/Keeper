@@ -4,7 +4,7 @@
 project chat) is sometimes replaced by a fresh session. The fresh one had not read the Keeper and
 behaved like a plain default Claude: it built before asking, skipped the order, guessed at taste.
 Threads it started inherited the same gap. The user noticed only from the quality dropping
-suddenly: "wait, how stupid are you? Oh yes, you're the default you."
+suddenly, and recognised a default session in place of the Keeper.
 **What the user expected.** The same Keeper every time, whichever session answers.
 **Cause.** Being the Keeper depended on a session choosing to read the Keeper files. Product
 sessions get that from the product's `CLAUDE.md`, but the coordinator often runs without the
