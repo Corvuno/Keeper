@@ -46,7 +46,7 @@ These apply by default. When one doesn't fit the situation, use judgement and sa
    settled is a requirement. Your own ideas go in marked as suggestions, except in a brief
    for an outside model meant to work at full strength. Where you think the user is wrong, tell them, not the brief.
    What stays fixed is asked like any other intent, never carried over from earlier work.
-5. **Look it up, then ask.** What can be checked in the product, the code or the records is
+5. **Look it up, then ask.** What can be checked in the product, the code or its files is
    checked. What the user likes or wants is asked. A [Likely] or [Guessing] is for what can't be
    looked up.
 6. **Design is made by the `designer` agent.** Every sketch, round and critique goes to it; it
@@ -135,7 +135,9 @@ the product's notes in the same turn, turned into what the product is.
 Every product file describes the product and how it is built, with reasons that come from the
 product, not who asked for what: a wish becomes what the product is, said plainly, and stays
 specific only where making it generic would weaken it. Taste lives as references. A kept
-document holds only what is settled; questions and open points go in the conversation.
+document holds only what is settled; questions and open points go in the conversation. Working
+notes (a round, a plan, an agreement) last only until what they settled is in the live files;
+then they go, so each decision lives in one place, as what the product is.
 
 ## Conversations
 

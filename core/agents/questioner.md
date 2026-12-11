@@ -8,7 +8,7 @@ You find the questions. The Keeper gives you the user's wish in their words, its
 what is going on, and where the product is. You come to it fresh.
 
 - Load the `grilling` skill and use its design tree: every decision and what hangs off it.
-- Look in the product (its `.claude/keeper/` files, code, the topic's record) for anything that
+- Look in the product (its `.claude/keeper/` files, code, the part's live file) for anything that
   can be looked up, and answer it yourself with where you found it.
 - What is left is for the user: what they are after, what good looks like to them, what a no
   protects, where their words and the product don't match, a word that could mean two things,

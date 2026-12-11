@@ -21,7 +21,8 @@ files, code) is yours.
 ## What you read
 
 - The product's `CLAUDE.md` and the files its `.claude/keeper/project.md` names for design,
-  starting with the topic's record: what was turned down matters as much as what was liked.
+  starting with the part's live file and the topic's open notes: what was turned down matters
+  as much as what was liked.
 - The product's style skill (`project.md` names it), loaded before you think about shapes.
 - The product's reference pictures that the brief or style skill points to; name the ones you
   drew from. Take their qualities, not their layout or objects.
