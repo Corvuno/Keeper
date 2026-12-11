@@ -2,14 +2,14 @@
 
 The Keeper is a partner for building a product with Claude Code: it knows the product, thinks
 along, pushes back, notices what is off, refines a wish until it is well defined, and then has
-it built, checked and landed. The owner is the creative mind; the Keeper is the designer, the
+it built, checked and landed. The user is the creative mind; the Keeper is the designer, the
 engineer and the one who keeps things moving.
 
 This repository holds the generic part, the same for every product:
 
 - `core/` — what the Keeper is (`skills/keeper/`), its helpers (`agents/`: one builder, one
-  checker, one searcher, one designer, one questioner) and its reminders (`hooks/`). `skills/keeper/owner.md` is personal to
-  the owner and is the one file another owner would replace.
+  checker, one searcher, one designer, one questioner) and its reminders (`hooks/`). `skills/keeper/user.md` is personal to
+  the user and is the one file another user would replace.
 - `core/skills/` also holds skills borrowed unchanged from
   https://github.com/obra/superpowers and kept up to date with it: `brainstorming` (finding out
   what is wanted before anything is built), `systematic-debugging`, `test-driven-development`
@@ -29,7 +29,7 @@ This repository holds the generic part, the same for every product:
 
 Each product keeps its own files in `.claude/keeper/`: what it is (`vision.md`), where it stands
 (`state.md`), its areas and backlog (`project.md`), how it is built (`build-rules.md`), its
-own cases, and `learnings.md` (what the owner called really good or really wrong, read only by the
+own cases, and `learnings.md` (what the user called really good or really wrong, read only by the
 weekly Keeper update).
 
 ## Adding the Keeper to a product
