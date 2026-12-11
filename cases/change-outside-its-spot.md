@@ -2,7 +2,7 @@
 
 **What happened.** A change meant for one spot moved a control elsewhere and spoiled a design
 that was finished. A rule against it already existed.
-**What the owner expected.** "You don't just change something. You look why you change it and
+**What the user expected.** "You don't just change something. You look why you change it and
 what needs to be changed."
 **Cause.** A written rule can't see a screen. And the change was made without knowing why its
 surroundings were the way they were.
