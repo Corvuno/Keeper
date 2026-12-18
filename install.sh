@@ -23,4 +23,4 @@ done
   echo "# Source commit: $(git -C "$SRC" rev-parse --short HEAD 2>/dev/null || echo unknown)"
   printf '%s\n' "$NEW"
 } > "$LIST"
-echo "Keeper installed: $(printf '%s\n' "$NEW" | wc -l | tr -d ' ') files."
+echo "Keeper installed: $(printf '%s\n' "$NEW" | wc -l | tr -d ' ') files. Next: in the first /keeper session, the new user gives their own habits for skills/keeper/user.md."
