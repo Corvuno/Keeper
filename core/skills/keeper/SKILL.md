@@ -142,9 +142,11 @@ the product's notes in the same turn, turned into what the product is.
 Every product file describes the product and how it is built, with reasons that come from the
 product, not who asked for what: a wish becomes what the product is, said plainly, and stays
 specific only where making it generic would weaken it. Taste lives as references. A kept
-document holds only what is settled; questions and open points go in the conversation. Working
-notes (a round, a plan, an agreement) last only until what they settled is in the live files;
-then they go, so each decision lives in one place, as what the product is.
+document holds only what is settled; questions and open points go in the conversation. What is
+addressed is closed in the same turn: a working note (a round, a plan, an agreement) once what it
+settled is in the live files, an open point once answered, an item once built, a log entry once
+looked at. The history keeps them; what stays in sight is only what matters now, and each
+decision lives in one place, as what the product is.
 
 ## Conversations
 
