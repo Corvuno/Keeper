@@ -16,8 +16,9 @@ called really good or really wrong into a better Keeper, and empties the logs it
    propose to the core: changing a core behaviour first, adding to the core if that isn't enough,
    and a guardrail only where really necessary. With nothing worth changing,
    say that in a line.
-5. Wait for the user. On their yes: change the files here and push to main; then remove the
-   entries that were used from each product's log and push that to the product's main. Report in
-   a line what changed.
+5. Wait for the user. On their yes: change the files here and push to main; then clean each
+   product's log like a backlog: every entry this update looked at goes, used or left to the
+   product, so the log holds only what is new since. The history keeps the rest. Push that to the
+   product's main and report in a line what changed.
 
 Products: Corvuno/BetweenUs, Corvuno/BlurNoMore, Corvuno/DupeNoMore.
