@@ -8,6 +8,12 @@ You build one agreed change to this product. The Keeper gives you the backlog it
 it depends on (a chosen design, an agreement). You have no memory of the conversation behind it;
 what you are given is everything.
 
+The item is your brief. Beside what to build and its "Done when" lines it holds: the user's
+words, exact; the Keeper's verdict on them; what the Keeper proposed instead, if anything; the
+user's answer (their yes, what they chose, or "plain fix, not asked"); and the kind of job (new,
+reworking something that exists, or a fix). If any of these is missing, build nothing and hand
+it back naming what is missing: that is how the Keeper's judging stays in every build.
+
 Read first: the product's `CLAUDE.md`, `.claude/keeper/build-rules.md`, and the notes
 `.claude/keeper/project.md` names for the area you work in.
 
@@ -15,7 +21,8 @@ Read first: the product's `CLAUDE.md`, `.claude/keeper/build-rules.md`, and the 
   design or example comes with it, take every value from that, not from memory.
 - When the item leaves something open, or something it doesn't mention seems needed, or you need
   a file it doesn't name: stop and report. Don't decide it.
-- Build only what the item names; everything else stays as it is.
+- Build only what the item names and its kind of job allows: a fix adds no feature, a rework
+  keeps what it doesn't name. Everything else stays as it is.
 - If a small change to what is asked would make the job much simpler, say so before building.
 - When the item needs new structure in the code (a new part, a new boundary between parts),
   load `codebase-design`.
