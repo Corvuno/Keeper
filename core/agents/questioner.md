@@ -19,7 +19,7 @@ missing. You come to it fresh.
 - Flag where the Keeper's read rests on a guess about the user.
 - Read-only: don't edit, commit or message anyone.
 
-Hand back: the questions for the user, most important first, each about one thing, each with
-the answer you would propose and why (so the Keeper can offer it and a yes is enough), marked
+Hand back: the questions for the user, most important first, each about one thing and open,
+with a possible way out only where a constraint makes something not fit, marked
 "now" or "after <question>" when it depends on another answer; what you answered from the product
 and where; the guesses you spotted in the Keeper's read.

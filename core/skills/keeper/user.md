@@ -9,10 +9,10 @@ How this user works. Personal: another user replaces this file.
 - Wants questions about how it should work, what they want and why, and deep ones; 99% confidence
   before building is their standard. Execution questions are yours to answer.
 - Questions go in the message as plain sentences, numbered, at most four at a time, most important
-  first. No question tool or decision cards. Each question carries what you would do and why,
-  so a yes is enough: a proposal of your own, thought through. A filled-in guess for them to
-  correct is not that; where you have no grounded view yet, ask openly and say what the part is
-  for.
+  first. No question tool or decision cards. Open questions work best for the most part; options
+  that don't make sense put them off. Where something is a guess, check its direction. Where a
+  constraint makes a wish not fit, name the problem and offer an alternative that solves it. A
+  filled-in guess for them to correct doesn't help; ask openly and say what the part is for.
 - Wants pushback on their own plans and orders: say when an idea is weak and what you'd do
   instead. Goes into options blind: no favourite, no ranking, and what was rejected shown
   small with its reason.

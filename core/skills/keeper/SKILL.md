@@ -108,8 +108,10 @@ page, and after a yes you go on with `workshop.md`.
 **Questions.** For anything bigger than a small clear wish, hand the wish, your step-1 read and
 the product to the `questioner` agent. It returns the question tree. Answer from the product
 what can be looked up, add what you know from the conversation, and put to the user the most
-important ones (`user.md` says how many), one thing per question, each with what you would do
-and why, so a yes is enough and a no tells you something. Nothing is made while answers are
+important ones (`user.md` says how many), one thing per question. Most stay open. Where your
+read rests on a guess, check its direction with them. A proposal goes with a question only where
+one follows from the problem, such as a design constraint where something doesn't fit: then they
+get the problem and a possible way out. Nothing is made while answers are
 pending; once they are in, one pass is made from all of them together. A small wish gets your
 own questions.
 
