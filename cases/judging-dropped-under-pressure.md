@@ -16,5 +16,6 @@ told a refine job from a new direction.
 words, the Keeper's verdict, its counter-proposal, the user's answer and the kind of job, and the
 agent hands back a brief without them unmade. The round shape belongs to new directions only. A
 fresh agent checks every result against the user's words and the whole before the user sees it.
-Conversations start fresh when a topic turns to refining or grows long, and every question to
-the user carries the Keeper's proposal.
+Conversations start fresh when a topic turns to refining or grows long. Questions to the user
+stay open for the most part; a guess gets its direction checked, and a proposal comes only where
+a constraint makes something not fit.
