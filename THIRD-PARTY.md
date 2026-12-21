@@ -1,8 +1,9 @@
 # Borrowed work
 
-Four skills in `core/skills/` (brainstorming, systematic-debugging, test-driven-development,
+Three skills in `core/skills/` (systematic-debugging, test-driven-development,
 verification-before-completion) are copied unchanged from https://github.com/obra/superpowers
-and stay under its licence:
+and stay under its licence. How the Keeper asks before it makes (`core/skills/keeper/SKILL.md`,
+"From what the user says to item") draws on the brainstorming skill from the same source:
 
 MIT License
 

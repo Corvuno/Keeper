@@ -11,9 +11,8 @@ This repository holds the generic part, the same for every product:
   checker, one searcher, one designer, one questioner) and its reminders (`hooks/`). `skills/keeper/user.md` is personal to
   the user and is the one file another user would replace.
 - `core/skills/` also holds skills borrowed unchanged from
-  https://github.com/obra/superpowers and kept up to date with it: `brainstorming` (finding out
-  what is wanted before anything is built), `systematic-debugging`, `test-driven-development`
-  and `verification-before-completion`. Three more come unchanged from
+  https://github.com/obra/superpowers and kept up to date with it: `systematic-debugging`,
+  `test-driven-development` and `verification-before-completion`. Three more come unchanged from
   https://github.com/mattpocock/skills: `grilling` (finding the deeper questions),
   `codebase-design` and `improve-codebase-architecture` (how code is laid out). Fourteen design
   and animation skills come unchanged from https://github.com/emilkowalski/skills. `frontend-design`
