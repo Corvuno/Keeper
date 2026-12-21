@@ -1,7 +1,7 @@
 name: Update the borrowed skills
 
-# Twenty-two skills in core/skills/ are copied unchanged from their sources (MIT, impeccable Apache 2.0):
-# from https://github.com/obra/superpowers: brainstorming, systematic-debugging,
+# Twenty-one skills in core/skills/ are copied unchanged from their sources (MIT, impeccable Apache 2.0):
+# from https://github.com/obra/superpowers: systematic-debugging,
 #   test-driven-development, verification-before-completion;
 # from https://github.com/mattpocock/skills: grilling, codebase-design,
 #   improve-codebase-architecture;
@@ -11,7 +11,7 @@ name: Update the borrowed skills
 #   choreograph;
 # from https://github.com/pbakaus/impeccable: impeccable.
 # This keeps them up to date with their sources. Runs every Monday and when started by hand.
-# Only those twenty-two folders are touched.
+# Only those twenty-one folders are touched.
 on:
   schedule:
     - cron: "40 4 * * 1"
@@ -27,9 +27,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch the source
         run: git clone --depth 1 https://github.com/obra/superpowers "$RUNNER_TEMP/superpowers"
-      - name: Copy the four skills
+      - name: Copy the three superpowers skills
         run: |
-          for s in brainstorming systematic-debugging test-driven-development verification-before-completion; do
+          for s in systematic-debugging test-driven-development verification-before-completion; do
             if [ -d "$RUNNER_TEMP/superpowers/skills/$s" ]; then
               rm -rf "core/skills/$s"
               cp -r "$RUNNER_TEMP/superpowers/skills/$s" "core/skills/$s"
