@@ -22,3 +22,5 @@ called really good or really wrong into a better Keeper, and empties the logs it
    product's main and report in a line what changed.
 
 Products: Corvuno/BetweenUs, Corvuno/BlurNoMore, Corvuno/DupeNoMore.
+Also read this repository's own log (Corvuno/Keeper, same path): it holds what was learned in work
+that has no repository of its own.
