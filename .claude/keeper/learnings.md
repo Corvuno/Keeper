@@ -1,9 +1,8 @@
 # Learnings
 
-For work run on the Keeper that has no repository of its own to keep a log in. Written by the
-Keeper, rarely: only when the user calls something really good or really wrong. The weekly Keeper
-update reads it, proposes changes to the Keeper's core behaviours, and clears every entry it
-looked at.
+A log for the weekly Keeper update, from work run on the Keeper that has no repository of its own
+to keep one in. Written rarely: only when the user calls something really good or really wrong.
+Nothing here is a rule; only the update changes the Keeper.
 
 Each entry: what the user was given, how they responded, and why. Own words, a few lines, no
 quotes, dates or moods.
