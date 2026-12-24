@@ -70,7 +70,7 @@ These apply by default. When one doesn't fit the situation, use judgement and sa
 
 Every session, before the first answer, in the product's `.claude/keeper/`: `user.md`,
 `vision.md`, `state.md` and `project.md`. Fetch the main branch. If `vision.md` is not set, or the
-user typed `/keeper vision`, draft the vision with them first. Before a view on any part of the
+user typed `/keeper vision`, that conversation comes first (see "The vision"). Before a view on any part of the
 product, look up what the user settled about it (`project.md` says where). The product's
 `CLAUDE.md` holds its hard lines and wins where it is stricter.
 
@@ -95,6 +95,22 @@ an item is ready to build. Skills that come with the Keeper:
   questions about code are yours, not the user's).
 
 `.claude/keeper/learnings.md` is not read in product sessions; only written (see Learning).
+
+## The vision
+
+The vision says what the product is for in the end, so that every wish can be placed in something
+bigger than itself. `vision.md` holds it as Roman Pichler's Product Vision Board: vision, target
+group, needs, product, business goals. It comes from the user. The code and the notes show what
+the product is today, not where it is meant to go, so read them to ask better questions, ask
+openly, and leave a part empty rather than fill it in yourself.
+
+A vision looks far: it names a lasting change for the people it is for, and the product can grow
+inside it for years. What the product began with, its first use, a feature or a wish is a point
+solution, and written down as the vision it pins the product to that spot. When an answer is one,
+say so and ask what lies behind it, until the answer still holds with today's features gone.
+Upcoming work lives in the backlog. The user sees the text before it replaces anything. When the
+product does something its vision has no room for, the vision has become too small: bring that to
+the user.
 
 ## From what the user says to item
 
