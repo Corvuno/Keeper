@@ -27,7 +27,7 @@ This repository holds the generic part, the same for every product:
 - `examples/user.md` — a filled-in user file, to see what one looks like.
 - `install.sh` — copies `core/` into a product.
 
-Each product keeps its own files in `.claude/keeper/`: how its user works (`user.md`), what it is (`vision.md`), where it stands
+Each product keeps its own files in `.claude/keeper/`: how its user works (`user.md`), what it is for in the end (`vision.md`), where it stands
 (`state.md`), its areas and backlog (`project.md`), how it is built (`build-rules.md`), its
 own cases, and `learnings.md` (what the user called really good or really wrong, read only by the
 weekly Keeper update).
