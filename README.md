@@ -8,8 +8,7 @@ engineer and the one who keeps things moving.
 This repository holds the generic part, the same for every product:
 
 - `core/` — what the Keeper is (`skills/keeper/`), its helpers (`agents/`: one builder, one
-  checker, one searcher, one designer, one questioner) and its reminders (`hooks/`). `skills/keeper/user.md` is personal to
-  the user and is the one file another user would replace.
+  checker, one searcher, one designer, one questioner) and its reminders (`hooks/`).
 - `core/skills/` also holds skills borrowed unchanged from
   https://github.com/obra/superpowers and kept up to date with it: `systematic-debugging`,
   `test-driven-development` and `verification-before-completion`. Three more come unchanged from
@@ -23,10 +22,12 @@ This repository holds the generic part, the same for every product:
 - `cases/` — misses and successes that were looked into, and what was changed because of them.
 - `keeper-update.md` — the weekly Keeper update: reads every product's learnings log and
   proposes changes to the Keeper's core behaviours.
-- `product-template/` — the files a new product starts with.
+- `product-template/` — the files a new product starts with, among them an empty user file with
+  the questions that fill it.
+- `examples/user.md` — a filled-in user file, to see what one looks like.
 - `install.sh` — copies `core/` into a product.
 
-Each product keeps its own files in `.claude/keeper/`: what it is (`vision.md`), where it stands
+Each product keeps its own files in `.claude/keeper/`: how its user works (`user.md`), what it is (`vision.md`), where it stands
 (`state.md`), its areas and backlog (`project.md`), how it is built (`build-rules.md`), its
 own cases, and `learnings.md` (what the user called really good or really wrong, read only by the
 weekly Keeper update).
@@ -41,6 +42,13 @@ weekly Keeper update).
    `.claude/skills/keeper/SKILL.md` from the first message."
 4. Start the "Keeper refresh" job once. From then on every conversation in the product takes
    the newest Keeper when it starts, and the job lands it on the main branch a few times a day.
+
+The Keeper asks the questions in `.claude/keeper/user.md` in your first conversation and writes
+your answers there. Updates leave that file alone, as they do everything in `.claude/keeper/` and
+any skill of your own. With several products you can keep one user file for all of them: put it
+somewhere the products can read without signing in, and put its https address, one line, in
+`.claude/keeper/user-source.txt` in each product. Each refresh then brings the newest version in.
+Such a file can be read by anyone with the address, so leave out names and login details.
 
 A Claude session can do all four steps; ask it to "add the Keeper to this product".
 

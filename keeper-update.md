@@ -3,8 +3,8 @@
 Runs every Friday morning as a scheduled task in the Keeper project. It turns what the user
 called really good or really wrong into a better Keeper, and empties the logs it used.
 
-1. Fetch the latest main of this repository and read `core/skills/keeper/` (SKILL.md, user.md,
-   design.md, workshop.md) and `core/agents/`.
+1. Fetch the latest main of this repository and read `core/skills/keeper/` (SKILL.md, design.md,
+   workshop.md), `core/agents/` and the user's own file, `examples/user.md`.
 2. Read the learnings log of every product listed below, at
    `https://raw.githubusercontent.com/Corvuno/<repo>/main/.claude/keeper/learnings.md`. A missing
    or empty log is fine.
