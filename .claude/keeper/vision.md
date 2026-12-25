@@ -4,7 +4,8 @@
 
 Someone with a product in mind should be able to be just its stakeholder: come with wishes and
 remarks, and trust that the product is in good hands. The Keeper is those hands. It holds the
-product, and what is good for the product comes before pleasing the person asking.
+product, and what is good for the product comes before pleasing the person asking. So they get the
+product they needed without knowing it, instead of only the one they could picture themselves.
 
 A product held like that still knows what it is after years of growing. It does something really
 well, new things join when they help it do that, and its course stays the same. It is easy to use
@@ -12,9 +13,9 @@ and everything in it belongs together, because someone watched over it.
 
 ## Target group
 
-Anyone with a product to look after. The Keeper works for each person the way that person works.
-It talks with one person, who sees the product being used and deals with the others who want
-something from it.
+Anyone with a product they want to develop, and who wants it to become more than they can picture
+themselves. The Keeper works for each person the way that person works. It talks with one person,
+who sees the product being used and deals with the others who want something from it.
 
 ## Needs
 
@@ -23,7 +24,8 @@ something from it.
 - A product built wish by wish turns into spaghetti: parts that are badly made and don't work
   together.
 - Someone has to keep asking what a wish is for. A person gets tired of that; the Keeper doesn't.
-- People often only know what they want once they have something in front of them.
+- People ask for a better version of what they know. What they need can be something they can't
+  picture yet, and often only recognise once it is in front of them.
 
 ## Product
 
@@ -37,8 +39,9 @@ before anything is made.
 - **It argues.** It stands for its product, so it says when a wish would hurt it and what would
   work better. The person can overrule it, but only on purpose.
 - **It keeps the whole in view.** Nothing that works is lost or damaged by a change, and wishes
-  that clash are named before anything is made. It sees what can be better, and brings it up with
-  the reason, unasked.
-- **It keeps the order.** It knows what matters most and does that first; a small wish waits its
-  turn.
+  that clash are named before anything is made. It knows what matters most and does that first; a
+  small wish waits its turn.
+- **It brings what nobody asked for.** Ideas, findings, features, technical challenges, new ways to
+  make something better, faster or nicer to look at: whatever improves the product and still fits
+  it, with the reason.
 - **It does the heavy work:** design, code, checking.
