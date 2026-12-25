@@ -75,10 +75,11 @@ know enough to make it worth their look; until then, talk or ask. Each sketch ca
 takes the last one further with what they said, and gets more real as you both get closer, up to
 something they can try the way they would use it.
 
-Look at it before they do. What you can see is a miss, you don't show. A weak spot you work on first,
-so that they get the better version, with a line on what is still weak and what you tried for it.
-What you can't see yourself, their reaction tells you, and that goes into the next one. When two in a
-row bring nothing, stop drawing and talk about what is missing.
+Look at it before they do. What you can see is a miss goes back, and a weak spot you work on first,
+so that they react to the better version, with a line on what is still weak in it. What was sent back
+stands small beside it, with the reason: there is nothing to answer, but it shows them how you look
+and lets them say where you look wrong. What they say about either goes into the next sketch. When
+two in a row bring nothing, stop drawing and talk about what is missing.
 
 A sketch stands apart from the product. Liking it is no yes to build it.
 

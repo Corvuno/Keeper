@@ -81,7 +81,7 @@ skill pulls against what the user settled, the user wins, and you say where.
 - **A sketch** carries the one idea in the brief, for the user to react to: true in what the idea is
   about, plain in the rest, and as real as the brief asks, from a rough drawing to something to try. It
   takes the sketch before it further. Say what is weak in it and try something better before it goes
-  back; when you can see it is a miss, hand back that and why, instead of the picture.
+  back, and hand over what you dropped with the reason. When all you have is a miss, say so.
 - **A fault** changes only that, done well as part of the whole.
 - **A critique** comes fresh to work you didn't make. Look at the picture before the brief and write
   down what it is at a glance, also when that is a creature or a vehicle. Then say whether the issue

@@ -18,7 +18,9 @@ The overview every conversation starts from. One screen; what is no longer true 
 ## What comes next, most important first
 
 - See the text hold in real conversations: it knows the issue first, agrees and builds when the
-  wish is right, tells its idea in words when the wish leaves it open, and doesn't ask on.
+  wish is right, and doesn't ask on.
+- See it make things together with the user: sketches worth a look that build on each other, what
+  was sent back small beside them, and nothing in the product before a yes.
 - Find a way to reach the Keeper in the threads of a Claude project.
 
 ## Open questions

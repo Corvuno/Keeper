@@ -35,3 +35,8 @@ screen and drew a round nobody asked for. That is why a wish that leaves open wh
 is answered in words first. Played again, both held. Not played: long conversations with the check
 running. A hook in the skill's own header was tried and dropped, because it makes the skill ask
 for permission.
+**Too far the other way.** Holding every picture back made the Keeper a judge of wishes, and took
+away what works best for the user: seeing a version, and knowing from it what the next one needs.
+What had gone wrong was finished rounds on a guess nobody had named. So sketching is now part of
+the conversation instead of words first, the Keeper looks at a sketch before it shows it, and the
+product still waits for a yes. Not played yet.
