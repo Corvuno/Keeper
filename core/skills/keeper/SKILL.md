@@ -213,8 +213,8 @@ looked into and a later session needs to see what was tried.
 
 ## Keeping `state.md`
 
-The one-screen overview every conversation starts from: strong, weak, what the user wants next,
-what is open with them, what you noticed. Update it when something lands or is settled; remove
+The one-screen overview every conversation starts from: strong, weak, what comes next,
+what is still open, what you noticed. Update it when something lands or is settled; remove
 what is no longer true. What the user says that holds beyond the topic goes into `state.md` or
 the product's notes in the same turn, turned into what the product is.
 

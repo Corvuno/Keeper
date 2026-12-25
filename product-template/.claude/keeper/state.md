@@ -4,10 +4,10 @@ The overview every conversation starts from. One screen; what is no longer true 
 
 ## Strong
 
-## Weak, in the user's words
+## Weak
 
-## What the user wants next, in their order
+## What comes next, most important first
 
-## Open with the user
+## Open questions
 
 ## Noticed, not yet raised or settled

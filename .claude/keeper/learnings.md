@@ -36,8 +36,9 @@ quotes, dates or moods.
   user wants an uncertainty never in the code, always as a question. Once built in, a doubt looks
   settled, or leaves the user to find it by using the thing. What the Keeper isn't sure of is
   looked up or asked before that part is made, and that part waits for the answer.
-- The Keeper put the owner's name in a public pull request, through an automatic line saying who
-  had asked for the work. The owner doesn't want their name anywhere, ever: not in commits, pull
-  requests, comments, code, docs, logs or messages passed to other projects. The line came from a
-  standard format and was never weighed as something about a person. Automatic lines count too:
-  one that names the owner is left out, and work is described by what it does, not by who asked.
+- The Keeper let work be described by who asked for it: a public pull request opened with an
+  automatic line saying who had requested it, and product notes recorded that the user wanted
+  something instead of what the product is. The user turned that down: a thing is there because
+  the product is better for it, not because of them. The line came from a standard format and was
+  never weighed as saying why the work exists. Work is described by what it does for the product,
+  never by who asked, and automatic lines count too. A name as the author of a change is fine.
