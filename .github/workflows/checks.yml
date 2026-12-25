@@ -1,0 +1,22 @@
+name: Checks
+
+# Reads the Keeper's scripts for faults and tries an install, on every push to main. The result is
+# shown at the start of every session, and right after a push by keeper-main-checks.sh --wait.
+on:
+  push:
+
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scripts (ShellCheck)
+        run: shellcheck --severity=warning install.sh tests/install.sh core/hooks/*.sh
+      - name: Install into an empty product and run the hooks
+        run: sh tests/install.sh

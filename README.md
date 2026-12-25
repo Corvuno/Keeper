@@ -11,7 +11,8 @@ This repository holds the generic part, the same for every product:
 - `core/` — what the Keeper is (`skills/keeper/`), its helpers (`agents/`: one builder, one
   checker, one searcher, one designer, one questioner) and its hooks (`hooks/`): a reminder before
   every message, and `keeper-issue.sh`, which holds back making something until it is noted which
-  issue it solves, in the user's own words.
+  issue it solves, in the user's own words. `keeper-main-checks.sh` brings back what GitHub's
+  checks found, in a line.
 - `core/skills/` also holds skills borrowed unchanged from
   https://github.com/obra/superpowers and kept up to date with it: `systematic-debugging`,
   `test-driven-development` and `verification-before-completion`. Three more come unchanged from
@@ -45,6 +46,9 @@ weekly Keeper update).
    `.claude/skills/keeper/SKILL.md` from the first message."
 4. Start the "Keeper refresh" job once. From then on every conversation in the product takes
    the newest Keeper when it starts, and the job lands it on the main branch a few times a day.
+
+Tests and code checks run on GitHub, so they cost no tokens. The Keeper adds that workflow itself,
+in the tools of the product's language, with the first build that finds it missing.
 
 The Keeper asks the questions in `.claude/keeper/user.md` in your first conversation and writes
 your answers there. Updates leave that file alone, as they do everything in `.claude/keeper/` and

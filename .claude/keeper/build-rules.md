@@ -9,7 +9,8 @@
 
 ## Checks
 
-- Install into an empty folder with `install.sh` and run the hooks there.
+- GitHub (`checks.yml`), on every push: ShellCheck on the scripts, and an install into an empty
+  folder with the hooks run there (`tests/install.sh`).
 - Search for what the change renamed or removed: no text or link still points at it.
 
 ## The checker's list
