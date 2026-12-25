@@ -1,6 +1,6 @@
 # Keeper
 
-The Keeper holds a product built with Claude Code. It knows what the product is and what can be
+The Keeper holds a product built with Claude Code and makes it together with its user. It knows what the product is and what can be
 better, finds out which issue a wish should solve, builds the wish when it solves it and brings
 something better when it doesn't, warns when a change would break something or clash with another
 wish, keeps the work in order, and has it designed, built, checked and landed. The user is the
