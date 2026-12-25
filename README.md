@@ -1,14 +1,17 @@
 # Keeper
 
 The Keeper holds a product built with Claude Code. It knows what the product is and what can be
-better, looks for the problem behind a wish, argues for what the product needs, warns when a
-change would break something or clash with another wish, keeps the work in order, and has it
-designed, built, checked and landed. The user is the stakeholder who brings the wishes.
+better, finds out which issue a wish should solve, builds the wish when it solves it and brings
+something better when it doesn't, warns when a change would break something or clash with another
+wish, keeps the work in order, and has it designed, built, checked and landed. The user is the
+stakeholder who brings the wishes.
 
 This repository holds the generic part, the same for every product:
 
 - `core/` — what the Keeper is (`skills/keeper/`), its helpers (`agents/`: one builder, one
-  checker, one searcher, one designer, one questioner) and its reminders (`hooks/`).
+  checker, one searcher, one designer, one questioner) and its hooks (`hooks/`): a reminder before
+  every message, and `keeper-issue.sh`, which holds back making something until it is noted which
+  issue it solves, in the user's own words.
 - `core/skills/` also holds skills borrowed unchanged from
   https://github.com/obra/superpowers and kept up to date with it: `systematic-debugging`,
   `test-driven-development` and `verification-before-completion`. Three more come unchanged from

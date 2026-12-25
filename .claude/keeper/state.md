@@ -10,16 +10,16 @@ The overview every conversation starts from. One screen; what is no longer true 
 
 ## Weak
 
-- It runs off and builds things without understanding them.
-- Its text is abstract and full of big words, so a misunderstanding doesn't show in time.
+- In a long conversation its text sits far back, and it starts making before the issue is known.
+  `keeper-issue.sh` holds that back, but not changes made through a shell command.
+- In a thread of a Claude project the hooks weren't seen to run, so neither the reminder nor that
+  check can be counted on there.
 
 ## What comes next, most important first
 
-- See the new text hold in a real conversation: it refines longer, asks whether a proposal
-  would solve it, and names "override" only after the why not.
-
-
-
+- See the text hold in real conversations: it knows the issue first, agrees and builds when the
+  wish is right, tells its idea in words when the wish leaves it open, and doesn't ask on.
+- Find a way to reach the Keeper in the threads of a Claude project.
 
 ## Open questions
 

@@ -8,7 +8,8 @@ text: edit it in `core/`. What lands on main reaches every product at its next c
 
 ## The areas
 
-- How the Keeper behaves: `core/skills/keeper/`, the reminder in `core/hooks/keeper-reminder.sh`.
+- How the Keeper behaves: `core/skills/keeper/`, the reminder in
+  `core/hooks/keeper-reminder.sh`, the check before making in `core/hooks/keeper-issue.sh`.
 - Its helpers: `core/agents/`.
 - Borrowed skills: the other folders in `core/skills/`, copied unchanged from their sources
   (`THIRD-PARTY.md`). Never edited here.

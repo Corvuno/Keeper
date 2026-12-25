@@ -3,7 +3,9 @@
 - A behaviour is changed by rewriting the text that describes it. The same thing is said in one
   place; the reminder hook holds its short form and changes with it.
 - The generic text names no person and no product.
-- Scripts are plain `sh`, never block a session, and stay silent when there is nothing to say.
+- Scripts are plain `sh` and stay silent when there is nothing to say. When one can't do its work the
+  session goes on. The only thing one holds back is making something without a known issue
+  (`keeper-issue.sh`), and it says how to go on.
 
 ## Checks
 

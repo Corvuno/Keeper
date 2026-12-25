@@ -23,3 +23,15 @@ the references share and the user agreed. A lone "." was read as a yes and a ful
 The user wanted a question instead of a guess. Drawing had counted as a way of asking. Now
 a guess about the user is asked, a picture is making like any build, a design topic and each new
 reference open with a question and no picture, and a "." only means carry on.
+**Why wording alone didn't hold.** The only judge of "do I know enough to make this" was the one
+that wanted to make, at the moment it wanted to, far into a long conversation. Text that pressed
+harder on asking made a fresh session ask three or four questions about an issue the user had
+already named. So the first step became knowing the issue: known means agree and build or bring
+something better, unknown means ask. `keeper-issue.sh` holds back making until the issue is noted
+in the user's own words, and the makers judge for themselves whether the answer takes it away.
+**Played against the text before it.** Nine situations, once each, with fresh sessions. A first
+draft that only said "agree when the wish is right" ran off twice: it built two buttons on a quiet
+screen and drew a round nobody asked for. That is why a wish that leaves open what they will get
+is answered in words first. Played again, both held. Not played: long conversations with the check
+running. A hook in the skill's own header was tried and dropped, because it makes the skill ask
+for permission.
