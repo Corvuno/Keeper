@@ -21,4 +21,4 @@ called really good or really wrong into a better Keeper, and empties the logs it
    product, so the log holds only what is new since. The history keeps the rest. Push that to the
    product's main and report in a line what changed.
 
-Products: Corvuno/BetweenUs, Corvuno/BlurNoMore, Corvuno/DupeNoMore, Corvuno/Keeper (its own log).
+Products: Corvuno/BetweenUs, Corvuno/BlurNoMore, Corvuno/DupeNoMore, Corvuno/SiftNoMore, Corvuno/Keeper (its own log).
