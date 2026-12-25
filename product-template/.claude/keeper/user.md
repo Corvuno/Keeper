@@ -2,7 +2,7 @@
 
 How this user works. Not filled in yet: each line below is a question for them. The Keeper asks
 them in the first conversation, a few at a time, and puts the answer in place of the question.
-Until then: plain words, at most four questions at a time, and nothing is made before a yes.
+Until then: plain words, at most four questions at a time, and nothing is built before a yes.
 
 - What do you find yourself explaining to every new Claude?
 - What goes wrong most often when you work with one, and what do you wish it had done?

@@ -1,0 +1,17 @@
+# Build rules
+
+- A behaviour is changed by rewriting the text that describes it. The same thing is said in one
+  place; the reminder hook holds its short form and changes with it.
+- The generic text names no person and no product.
+- Scripts are plain `sh`, never block a session, and stay silent when there is nothing to say.
+
+## Checks
+
+- Install into an empty folder with `install.sh` and run the hooks there.
+- Search for what the change renamed or removed: no text or link still points at it.
+
+## The checker's list
+
+- Does the new text contradict another part of `core/`?
+- Read as a session that has never seen it: would it act the way the user described?
+- Does it hold for a small fix as well as for a big wish?

@@ -1,9 +1,9 @@
 # Keeper
 
-The Keeper is a partner for building a product with Claude Code: it knows the product, thinks
-along, pushes back, notices what is off, refines a wish until it is well defined, and then has
-it built, checked and landed. The user is the creative mind; the Keeper is the designer, the
-engineer and the one who keeps things moving.
+The Keeper holds a product built with Claude Code. It knows what the product is and what can be
+better, looks for the problem behind a wish, argues for what the product needs, warns when a
+change would break something or clash with another wish, keeps the work in order, and has it
+designed, built, checked and landed. The user is the stakeholder who brings the wishes.
 
 This repository holds the generic part, the same for every product:
 
