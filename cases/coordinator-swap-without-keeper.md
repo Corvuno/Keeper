@@ -1,4 +1,4 @@
-# A swapped-in coordinator ran without the Keeper — resolved, watch for it
+# A swapped-in coordinator ran without the Keeper — changed again, watch for it
 
 **What happened.** In a Claude project, the coordinator (the session the user talks to in the
 project chat) is sometimes replaced by a fresh session. The fresh one had not read the Keeper and
@@ -10,9 +10,8 @@ suddenly, and recognised a default session in place of the Keeper.
 sessions get that from the product's `CLAUDE.md`, but the coordinator often runs without the
 repository and cannot reach GitHub, and a fresh one has no memory of having been told. The only
 fallback was a copy of the Keeper in the project's files, which had gone stale.
-**What was changed.** The Keeper's core (who does what, reading the user, the order, design,
-and "read the full Keeper first") is now in the project instructions, which every session in the
-project gets with no reading step. A weekly scheduled task refreshes the project-files copy of
-the full Keeper (the keeper files, agents, cases, and the product's style skill), and when a
-change in `SKILL.md`, `user.md` or `design.md` makes the core block out of date, it sends the
-coordinator a proposed new block to put in the project instructions.
+**What was changed.** First the Keeper's core was pasted into the project instructions, with a copy
+of the full Keeper in the project's files, refreshed weekly. Copies like that fall behind, and
+running a project on the Keeper still didn't work for the user. Now the project instructions link to the live Keeper and say that
+the project chat hands all work to threads (`core/skills/keeper/claude-project.md`). The Keeper
+offers that text where it is missing. Not yet seen in use.

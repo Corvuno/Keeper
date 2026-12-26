@@ -21,7 +21,8 @@ The overview every conversation starts from. One screen; what is no longer true 
   wish is right, and doesn't ask on.
 - See it make things together with the user: sketches worth a look that build on each other, what
   was sent back small beside them, and nothing in the product before a yes.
-- Find a way to reach the Keeper in the threads of a Claude project.
+- See a Claude project run on the text in `claude-project.md`: the project chat hands work on, and
+  its threads act as the Keeper.
 
 ## Open questions
 

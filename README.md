@@ -59,12 +59,11 @@ Such a file can be read by anyone with the address, so leave out names and login
 
 A Claude session can do all four steps; ask it to "add the Keeper to this product".
 
-When the product is worked on in a Claude project, some sessions (the project chat's
-coordinator above all) run without the repository and often cannot reach GitHub, so they never
-read the Keeper. Two more things cover them: put the Keeper's core, in a few short paragraphs,
-in the project instructions, which every session gets; and keep a copy of the full Keeper in the
-project's files, refreshed weekly by a scheduled task that also proposes a new core block when
-the Keeper changes. See `cases/coordinator-swap-without-keeper.md`.
+When the product is worked on in a Claude project, put the text from
+`core/skills/keeper/claude-project.md` in the project instructions. It sends the project chat and
+every thread to the live Keeper, and has the project chat hand all work to threads. The Keeper
+offers it, filled in, when it runs in a project that lacks it. A project where the Keeper has never
+run can't notice that, so there you add it yourself the first time.
 
 ## Changing the Keeper
 
